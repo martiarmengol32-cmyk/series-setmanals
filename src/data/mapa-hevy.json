@@ -1,0 +1,308 @@
+{
+  "nota": "colze null --> l'app ho pregunta a la primera importació. estat revisar --> correspondència aproximada, confirmar-la",
+  "mapa": [
+    {
+      "hevy": "Incline Bench Press (Barbell)",
+      "cataleg": "Press inclinat amb barra",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Pull Up",
+      "cataleg": "Dominades pronades",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Seated Incline Curl (Dumbbell)",
+      "cataleg": "Curl inclinat amb manuelles",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Triceps Rope Pushdown",
+      "cataleg": "Extensió de tríceps a politja amb corda",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Lateral Raise (Dumbbell)",
+      "cataleg": "Elevacions laterals amb manuelles",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Lateral Raise (Cable)",
+      "cataleg": "Elevacions laterals a politja",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Cable Core Pallof Press",
+      "cataleg": "Pallof press",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Bench Press (Barbell)",
+      "cataleg": "Press banca amb barra",
+      "estat": "ok"
+    },
+    {
+      "hevy": "CMJ",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "Warm Up",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "DL barra hexagonal",
+      "cataleg": "Pes mort convencional",
+      "estat": "revisar"
+    },
+    {
+      "hevy": "Squat (Barbell)",
+      "cataleg": "Sentadilles amb barra",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Butterfly (Pec Deck)",
+      "cataleg": "Pec deck",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Triceps Dip",
+      "cataleg": "Dips en paral·leles",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Sprints",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "Cable Fly Crossovers",
+      "cataleg": "Obertures a politges",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Pendlay Row (Barbell)",
+      "cataleg": "Rem Pendlay",
+      "estat": "ok",
+      "colze": null
+    },
+    {
+      "hevy": "Broad jump",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "Triceps Pushdown",
+      "cataleg": "Extensió de tríceps a politja amb barra",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Seated Cable Row - V Grip (Cable)",
+      "cataleg": "Rem a politja baixa",
+      "estat": "ok",
+      "colze": null
+    },
+    {
+      "hevy": "T Bar Row",
+      "cataleg": "Rem amb barra T",
+      "estat": "ok",
+      "colze": null
+    },
+    {
+      "hevy": "Single Arm Cable Row",
+      "cataleg": "Rem unilateral a politja",
+      "estat": "ok",
+      "colze": null
+    },
+    {
+      "hevy": "Bicep Curl (Dumbbell)",
+      "cataleg": "Curl amb manuelles",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Dead Bug",
+      "cataleg": null,
+      "estat": "sense_equivalent"
+    },
+    {
+      "hevy": "Hammer Curl (Cable)",
+      "cataleg": "Curl martell",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Chest Supported T Bar Row",
+      "cataleg": "Rem amb suport al pit",
+      "estat": "ok",
+      "colze": null
+    },
+    {
+      "hevy": "Seated Cable Row - Bar Grip",
+      "cataleg": "Rem a politja baixa",
+      "estat": "ok",
+      "colze": null
+    },
+    {
+      "hevy": "Overhead Press (Dumbbell)",
+      "cataleg": "Press militar amb manuelles",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Incline Bench Press (Smith Machine)",
+      "cataleg": "Press inclinat Smith",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Pogos",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "copenhagen plank",
+      "cataleg": "Copenhagen plank",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Bulgarian Split Squat (Dumbbell)",
+      "cataleg": "Sentadilla búlgara",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Dumbbell Row",
+      "cataleg": "Rem unilateral amb mancuerna",
+      "estat": "revisar",
+      "colze": null
+    },
+    {
+      "hevy": "Shoulder Press (Dumbbell)",
+      "cataleg": "Press amb manuelles assegut",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Single Arm Triceps Pushdown (Cable)",
+      "cataleg": "Extensió unilateral a politja",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Triceps Extension (Cable)",
+      "cataleg": "Extensió de tríceps a politja amb barra",
+      "estat": "revisar"
+    },
+    {
+      "hevy": "Single Leg Standing Calf Raise (Dumbbell)",
+      "cataleg": "Elevacions unilaterals de bessons",
+      "estat": "ok"
+    },
+    {
+      "hevy": "MB chest throw",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "Lat Pulldown (Cable)",
+      "cataleg": "Jaló al pit",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Overhead Triceps Extension (Cable)",
+      "cataleg": "Extensió de tríceps per sobre del cap amb corda",
+      "estat": "ok"
+    },
+    {
+      "hevy": "tibial",
+      "cataleg": null,
+      "estat": "sense_equivalent"
+    },
+    {
+      "hevy": "Smith squat CB",
+      "cataleg": "Sentadilles a Smith",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Lateral Box Jump",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "Side Plank",
+      "cataleg": "Planxa lateral",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Iso-Lateral Row (Machine)",
+      "cataleg": "Rem a màquina",
+      "estat": "ok",
+      "colze": null
+    },
+    {
+      "hevy": "Seated Incline Hammer Curl (Dumbbell)",
+      "cataleg": "Curl martell",
+      "estat": "revisar"
+    },
+    {
+      "hevy": "Low Cable Fly Crossovers",
+      "cataleg": "Obertures a politges baixes",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Romanian Deadlift (Barbell)",
+      "cataleg": "Pes mort romanès",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Power Clean",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "Plank",
+      "cataleg": "Plank",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Bird Dog",
+      "cataleg": "Bird dogs",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Hollow Rock",
+      "cataleg": "Hollow body hold",
+      "estat": "revisar"
+    },
+    {
+      "hevy": "Box Jump",
+      "cataleg": null,
+      "estat": "no_compta"
+    },
+    {
+      "hevy": "Leg Extension (Machine)",
+      "cataleg": "Extensió de quàdriceps a màquina",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Seated Calf Raise",
+      "cataleg": "Seated calf raises",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Single Arm Landmine Press (Barbell)",
+      "cataleg": "Landmine press",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Chest Press (Machine)",
+      "cataleg": "Chest press",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Hammer Curl (Dumbbell)",
+      "cataleg": "Curl martell",
+      "estat": "ok"
+    },
+    {
+      "hevy": "Triceps Extension (Dumbbell)",
+      "cataleg": "Extensió per sobre del cap amb mancuerna",
+      "estat": "revisar"
+    }
+  ]
+}

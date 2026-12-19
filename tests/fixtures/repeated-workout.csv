@@ -1,0 +1,8 @@
+title,start_time,end_time,description,exercise_title,superset_id,exercise_notes,set_index,set_type,weight_lbs,reps,distance_miles,duration_seconds,rpe
+"Upper  💪","7 Dec 2026, 18:00","7 Dec 2026, 19:00","","Bench Press (Barbell)",,"",0,"warmup",45,10,,,
+"Upper  💪","7 Dec 2026, 18:00","7 Dec 2026, 19:00","","Bench Press (Barbell)",,"",1,"normal",135,8,,,
+"Upper  💪","7 Dec 2026, 18:00","7 Dec 2026, 19:00","","Bench Press (Barbell)",,"",2,"normal",135,8,,,
+"Legs","9 Dec 2026, 18:00","9 Dec 2026, 19:00","","Squat (Barbell)",,"",0,"normal",185,5,,,
+"Upper  💪","7 Dec 2026, 18:00","7 Dec 2026, 19:00","","Bench Press (Barbell)",,"",0,"warmup",45,10,,,
+"Upper  💪","7 Dec 2026, 18:00","7 Dec 2026, 19:00","","Bench Press (Barbell)",,"",1,"normal",135,8,,,
+"Upper  💪","7 Dec 2026, 18:00","7 Dec 2026, 19:00","","Bench Press (Barbell)",,"",2,"normal",135,8,,,

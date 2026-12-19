@@ -1,0 +1,2449 @@
+{
+  "setmana_comenca": "dilluns",
+  "musculs": [
+    "Pectoral",
+    "Dorsals",
+    "Esquena alta i mitjana",
+    "Trapezi superior",
+    "Deltoide anterior",
+    "Deltoide lateral",
+    "Deltoide posterior",
+    "Bíceps braquial i braquial",
+    "Tríceps",
+    "Avantbraços",
+    "Recte abdominal",
+    "Oblics",
+    "Erectors espinals",
+    "Quàdriceps",
+    "Isquiotibials",
+    "Glutis",
+    "Abductors",
+    "Adductors",
+    "Bessons",
+    "Soli"
+  ],
+  "exercicis": [
+    {
+      "nom": "Ab wheel rollout",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Abducció de maluc a màquina",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Abducció de maluc a politja",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Abducció de maluc amb bandes",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Abducció de maluc assegut",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Abducció lateral estirat",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Abducció unilateral de maluc",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Adducció de maluc a màquina",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Adducció de maluc a politja",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Adducció de maluc amb bandes",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Adducció lateral estirat",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Adductor machine",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Adductor raises",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Agafades isomètriques",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Back extensions amb enfocament en glutis",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Band pull-aparts",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Belt squat",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Bicycle crunches",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Bird dogs",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Body saw",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Cable kickbacks",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Cable leg curls",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Calf raises assegut a Smith",
+      "musculs": [
+        "Soli"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Calf raises assegut unilateral",
+      "musculs": [
+        "Soli"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Calf raises en hack squat",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Calf raises en leg press",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Chest press",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Clamshells",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Contractora de pectoral",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Copenhagen plank",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Copenhagen plank amb genoll flexionat",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Cossack squats",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Crunch a màquina",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Crunch a politja",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Crunch abdominal",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Crunch amb pes",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Crunch declinat",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Crunch invers",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Crunch lateral",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Crunch oblic",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl a politja alta",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl a politja baixa",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl altern",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl amb agarre invers",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl amb bandes elàstiques",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl amb barra darrere del cos",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl amb barra EZ",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl amb manuelles",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl assegut",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl Bayesian",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl concentrat",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl de bíceps amb barra recta",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl femoral assegut",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl femoral dempeus",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl femoral estirat",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl femoral unilateral",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl inclinat amb manuelles",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl martell",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl martell creuat",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl predicador a màquina",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl predicador amb barra",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl predicador amb manuelles",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl Scott",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl simultani",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Curl unilateral a politja",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Cyclist squat",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Dead hangs",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Depressions escapulars",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Diamond push-ups",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Dips en banc",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Dips en paral·leles",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Dominades amb pes",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Dominades neutres",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Dominades pronades",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Dominades supines",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Donkey calf raises",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Drag curl",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Egyptian lateral raises",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de bessons a màquina",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de bessons a Smith",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de bessons amb genolls flexionats",
+      "musculs": [
+        "Soli"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de bessons amb manuelles",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de bessons assegut",
+      "musculs": [
+        "Soli"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de bessons dempeus",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de cames amb rotació",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de cames estirat",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de cames penjat",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de genolls amb rotació",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de genolls penjat",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de soli a màquina",
+      "musculs": [
+        "Soli"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions de soli amb mancuerna sobre els genolls",
+      "musculs": [
+        "Soli"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions en Y sobre banc inclinat",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions escapulars amb manuelles",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions frontals a politja",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions frontals amb barra",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions frontals amb corda",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions frontals amb disc",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions frontals amb manuelles",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions frontals unilaterals",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals a màquina",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals a màquina unilateral",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals a politja",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals amb bandes elàstiques",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals amb manuelles",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals assegut",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals inclinades",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals parcials",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions laterals unilaterals a politja",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions posteriors amb cables",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions posteriors en banc inclinat",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Elevacions unilaterals de bessons",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Encongiments a màquina",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Encongiments a politja",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Encongiments a Smith",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Encongiments amb barra darrere del cos",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Encongiments amb barra hexagonal",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Encongiments amb manuelles",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Encongiments d'espatlles amb barra",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensions lumbars",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensions lumbars a màquina",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió de canell a politja",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió de canell amb manuelles",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió de maluc a politja",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió de quàdriceps a màquina",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió de tríceps a politja amb barra",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió de tríceps a politja amb corda",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió de tríceps per sobre del cap amb corda",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió francesa amb barra",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió francesa amb manuelles",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió inversa a politja",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió per sobre del cap amb barra EZ",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió per sobre del cap amb mancuerna",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió unilateral a politja",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió unilateral de quàdriceps",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Extensió unilateral per sobre del cap",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Face pulls",
+      "musculs": [
+        "Esquena alta i mitjana",
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Farmer's carries",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Farmer's holds",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Farmer's walks",
+      "musculs": [
+        "Trapezi superior",
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Finger curls",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Fire hydrants",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Flexions",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Flexions amb agarre estret",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Flexions amb bandes elàstiques",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Flexions amb pes",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Flexions declinades",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Flexions inclinades",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Frog pumps",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Glute bridge",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Glute bridge amb barra",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Glute bridge unilateral",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Glute ham raise",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Good mornings",
+      "musculs": [
+        "Erectors espinals",
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Good mornings amb barra",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Grippers",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hack squat",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hack squat invers",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Handstand push-ups",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hex press",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "High pulls",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hip hikes",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hip thrust a màquina",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hip thrust amb barra",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hip thrust amb manuelles",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hiperextensions a 45°",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hiperextensions amb enfocament en isquiotibials",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hiperextensions horitzontals",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Hollow body hold",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Isomètrics d'extensió lumbar",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jackknife",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jaló al pit",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jaló al pit amb agarre ample",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jaló al pit amb agarre estret",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jaló amb agarre neutre",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jaló amb braços rectes",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jaló supí",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jaló unilateral",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Jefferson curls",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "JM press",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Kettlebell swings",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Kickbacks a màquina",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Kickbacks a politja",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Kickbacks amb manuelles",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Knee raises a cadira romana",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Landmine press",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Landmine rotations",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Lateral band walks",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Lateral lunges",
+      "musculs": [
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Lean-away lateral raises",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Leg curls amb fitball",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Leg press",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Leg press unilateral",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Lunges",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Monster walks",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Mountain climbers creuats",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Nordic hamstring curl",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures a politges",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures a politges altes",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures a politges baixes",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures amb manuelles",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures declinades amb manuelles",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures inclinades amb manuelles",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures inverses a politja",
+      "musculs": [
+        "Esquena alta i mitjana",
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures inverses amb manuelles",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Obertures inverses unilaterals",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pallof hold",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pallof press",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pec deck",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pes mort convencional",
+      "musculs": [
+        "Erectors espinals",
+        "Isquiotibials",
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pes mort romanès",
+      "musculs": [
+        "Erectors espinals",
+        "Isquiotibials",
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pes mort romanès amb manuelles",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pes mort sumo",
+      "musculs": [
+        "Erectors espinals",
+        "Isquiotibials",
+        "Glutis",
+        "Adductors"
+      ],
+      "variable": true
+    },
+    {
+      "nom": "Pike push-ups",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pinch grip holds",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pistol squat",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Plank",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Planxa amb moviment",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Planxa amb pes",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Planxa lateral",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Planxa lateral amb abducció",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Planxa lateral amb elevació de maluc",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Plate pinches",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press amb manuelles assegut",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press amb manuelles dret",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press Arnold",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press banca a màquina",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press banca amb agarre estret",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press banca amb barra",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press banca amb manuelles",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press banca Smith",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press convergent de pectoral",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press d'espatlles a màquina",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press declinat a màquina",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press declinat amb barra",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press declinat amb manuelles",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press inclinat a màquina",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press inclinat amb barra",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press inclinat amb manuelles",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press inclinat Smith",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press militar a Smith",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press militar amb barra",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press militar amb manuelles",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press tancat a Smith",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Press unilateral d'espatlla",
+      "musculs": [
+        "Deltoide anterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pronation i supination amb mancuerna",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pujar escales de puntetes",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pull-through a politja",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pulldown amb barra",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Pulldown amb corda",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rack carries",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rack pulls",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rear delt rows",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem a la cara amb corda",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem a màquina",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem a màquina amb colzes oberts",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem a politja baixa",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem al mentó amb agarre ample",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": true
+    },
+    {
+      "nom": "Rem alt a politja",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem amb agarre ample",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem amb agarre neutre",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem amb agarre pronat",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem amb agarre supí",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem amb barra",
+      "musculs": [],
+      "variable": true,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem amb barra amb agarre ample i colzes oberts",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem amb barra T",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem amb colzes oberts",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem amb manuelles",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem amb suport al pit",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem amb suport al pit orientat al deltoide posterior",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem invertit",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem invertit amb enfocament en dorsals",
+      "musculs": [
+        "Dorsals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem Meadows",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem Pendlay",
+      "musculs": [],
+      "variable": true,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem posterior amb colzes oberts",
+      "musculs": [
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rem unilateral a politja",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Rem unilateral amb mancuerna",
+      "musculs": [],
+      "variable": false,
+      "segons_colze": {
+        "obert": "Esquena alta i mitjana",
+        "tancat": "Dorsals"
+      }
+    },
+    {
+      "nom": "Retraccions escapulars a politja",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse crunch",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse curls amb barra",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse curls amb barra EZ",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse curls amb manuelles",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse fly amb manuelles",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse hyperextensions",
+      "musculs": [
+        "Erectors espinals",
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse lunges",
+      "musculs": [
+        "Quàdriceps",
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse pec deck",
+      "musculs": [
+        "Esquena alta i mitjana",
+        "Deltoide posterior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Reverse wrist curls",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rompecranis amb barra EZ",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rompecranis amb manuelles",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Rotacions de tronc a màquina",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Russian twists",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Russian twists amb pes",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Saltar a corda",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Seated calf raises",
+      "musculs": [
+        "Soli"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sentadilla amb manuelles",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sentadilla amb talons elevats",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sentadilla búlgara",
+      "musculs": [
+        "Quàdriceps",
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sentadilla profunda",
+      "musculs": [
+        "Glutis",
+        "Adductors"
+      ],
+      "variable": true
+    },
+    {
+      "nom": "Sentadilla sumo",
+      "musculs": [
+        "Glutis",
+        "Adductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sentadilles a Smith",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sentadilles amb barra",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sentadilles frontals",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sentadilles goblet",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Side bends a politja",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Side bends amb mancuerna",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Side steps amb banda",
+      "musculs": [
+        "Abductors"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Single-leg hip thrust",
+      "musculs": [
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Single-leg Romanian deadlift",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sissy squat",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sit-ups",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sit-ups declinats",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Skull crushers",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Sliding leg curls",
+      "musculs": [
+        "Isquiotibials"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Spanish squat",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Spider curl",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Split squats",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Squeeze press",
+      "musculs": [
+        "Pectoral"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Standing calf raises",
+      "musculs": [
+        "Bessons"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Step-ups",
+      "musculs": [
+        "Quàdriceps",
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Superman",
+      "musculs": [
+        "Erectors espinals"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Tate press",
+      "musculs": [
+        "Tríceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Toes to bar",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Towel hangs",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Trap-3 raises",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Upright rows",
+      "musculs": [
+        "Trapezi superior"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Upright rows amb agarre ample",
+      "musculs": [
+        "Deltoide lateral"
+      ],
+      "variable": true
+    },
+    {
+      "nom": "V-ups",
+      "musculs": [
+        "Recte abdominal"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Walking lunges",
+      "musculs": [
+        "Quàdriceps",
+        "Glutis"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Wall sit",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Woodchoppers a politja",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Woodchoppers de baix a dalt",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Woodchoppers de dalt a baix",
+      "musculs": [
+        "Oblics"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Wrist curls a politja",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Wrist curls amb barra",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Wrist curls amb manuelles",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Wrist curls darrere de l'esquena",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Wrist roller",
+      "musculs": [
+        "Avantbraços"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Y-raises",
+      "musculs": [
+        "Esquena alta i mitjana"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Zercher squat",
+      "musculs": [
+        "Quàdriceps"
+      ],
+      "variable": false
+    },
+    {
+      "nom": "Zottman curl",
+      "musculs": [
+        "Bíceps braquial i braquial"
+      ],
+      "variable": false
+    }
+  ]
+}

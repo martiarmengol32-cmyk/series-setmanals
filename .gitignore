@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+# Personal training data: never publish
+tests/fixtures/hevy-workouts.csv
+tests/*.local.test.ts
+workouts.csv
